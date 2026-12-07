@@ -4,6 +4,28 @@ import type { Project } from "../types/project";
 export const projects: Project[] = [
   {
     id: 1,
+    name: "ProjectFlow Demo",
+    description:
+      "An interactive project management dashboard featuring project tracking, task management with a Kanban board, team management, analytics, and browser-based data persistence. Built as a responsive standalone application.",
+    technologies: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Recharts",
+      "Lucide React",
+      "CSS",
+      "LocalStorage",
+    ],
+    githubUrl:
+      "https://github.com/foxsboi37/Project-Flow-Demo",
+    liveUrl:
+      "https://foxsboi37.github.io/Project-Flow-Demo/",
+    category: "Web App",
+    featured: true,
+    status: "Live",
+  },
+  {
+    id: 2,
     name: "WeatherNow",
     description:
       "A modern weather forecasting application featuring location search, current weather conditions, daily forecasts, and weather data from the Open-Meteo API.",
@@ -23,7 +45,7 @@ export const projects: Project[] = [
     status: "In Development",
   },
   {
-    id: 2,
+    id: 3,
     name: "Developer Portfolio",
     description:
       "My personal developer portfolio showcasing my technical skills, professional background, experience, and software development projects.",
@@ -42,7 +64,7 @@ export const projects: Project[] = [
     status: "Live",
   },
   {
-    id: 3,
+    id: 4,
     name: "Futuristic Portfolio",
     description:
       "A futuristic developer portfolio featuring a modern visual design, interactive elements, and a showcase of my software development skills and projects.",
