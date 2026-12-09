@@ -89,7 +89,7 @@ const Footer = () => {
               </a>
 
               <a
-                href="https://foxsboi37.github.io/james-houston-portfolio/"
+                href="https://foxsboi37.github.io/james-houston-futuristic-portfolio/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 text-sm text-gray-500 transition hover:text-violet-400"
