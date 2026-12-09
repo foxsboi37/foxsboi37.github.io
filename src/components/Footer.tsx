@@ -3,7 +3,6 @@ import {
   ArrowUp,
   Code2,
   Mail,
-  Github,
   Phone,
   ExternalLink,
 } from "lucide-react";
