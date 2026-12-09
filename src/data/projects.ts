@@ -6,7 +6,7 @@ export const projects: Project[] = [
     id: 1,
     name: "ProjectFlow Demo",
     description:
-      "An interactive project management dashboard featuring project tracking, task management with a Kanban board, team management, analytics, and browser-based data persistence. Built as a responsive standalone application.",
+      "An interactive project management application featuring project tracking, Kanban task management, team management, analytics, and browser-based data persistence. A responsive standalone demonstration of a modern project management platform.",
     technologies: [
       "React",
       "TypeScript",
@@ -28,7 +28,7 @@ export const projects: Project[] = [
     id: 2,
     name: "WeatherNow",
     description:
-      "A modern weather forecasting application featuring location search, current weather conditions, daily forecasts, and weather data from the Open-Meteo API.",
+      "A weather forecasting application featuring location search, current weather conditions, daily forecasts, precipitation information, wind conditions, and weather data powered by the Open-Meteo API.",
     technologies: [
       "React",
       "TypeScript",
@@ -48,7 +48,7 @@ export const projects: Project[] = [
     id: 3,
     name: "Developer Portfolio",
     description:
-      "My personal developer portfolio showcasing my technical skills, professional background, experience, and software development projects.",
+      "My personal developer portfolio showcasing my technical skills, professional background, Oracle ERP experience, and software development projects.",
     technologies: [
       "React",
       "TypeScript",
@@ -67,7 +67,7 @@ export const projects: Project[] = [
     id: 4,
     name: "Futuristic Portfolio",
     description:
-      "A futuristic developer portfolio featuring a modern visual design, interactive elements, and a showcase of my software development skills and projects.",
+      "A futuristic developer portfolio featuring a modern interface, interactive elements, visual effects, and a showcase of my software development skills and projects.",
     technologies: [
       "React",
       "TypeScript",
@@ -81,5 +81,23 @@ export const projects: Project[] = [
     category: "Portfolio",
     featured: true,
     status: "Completed",
+  },
+  {
+    id: 5,
+    name: "FOXDEV Project Flow",
+    description:
+      "An in-development full-stack SaaS project management platform designed around project tracking, task management, team collaboration, notifications, and user profiles. Built with a React and TypeScript frontend, backend API, and PostgreSQL database.",
+    technologies: [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "REST API",
+    ],
+    githubUrl:
+      "https://github.com/foxsboi37/FOXDEV-Project-Flow",
+    category: "Full-Stack SaaS",
+    featured: true,
+    status: "In Development",
   },
 ];

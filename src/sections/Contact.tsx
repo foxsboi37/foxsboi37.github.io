@@ -5,6 +5,7 @@ import {
   MessageSquare,
   MapPin,
   Send,
+  Phone,
 } from "lucide-react";
 
 const Contact = () => {
@@ -61,10 +62,25 @@ const Contact = () => {
                 </p>
               </div>
 
-              <ArrowUpRight
-                size={19}
-                className="shrink-0 text-gray-500 transition group-hover:text-violet-400"
-              />
+              <ArrowUpRight size={19} className="shrink-0 text-gray-500 transition group-hover:text-violet-400" />
+            </a>
+
+            <a
+              href="tel:+12253641400"
+              className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition hover:border-green-500/50 hover:bg-green-500/5"
+            >
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-green-500/10 text-green-400">
+                <Phone size={23} />
+              </div>
+
+              <div className="min-w-0 flex-1">
+                <p className="text-sm text-gray-500">Call Me</p>
+                <p className="mt-1 text-sm font-semibold text-white">
+                  (225) 364-1400
+                </p>
+              </div>
+
+              <ArrowUpRight size={19} className="shrink-0 text-gray-500 transition group-hover:text-green-400" />
             </a>
 
             <a
@@ -86,10 +102,7 @@ const Contact = () => {
                 </p>
               </div>
 
-              <ArrowUpRight
-                size={19}
-                className="shrink-0 text-gray-500 transition group-hover:text-cyan-400"
-              />
+              <ArrowUpRight size={19} className="shrink-0 text-gray-500 transition group-hover:text-cyan-400" />
             </a>
           </div>
 

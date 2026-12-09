@@ -1,5 +1,11 @@
 
-import { ArrowDown, ArrowUpRight, Terminal } from "lucide-react";
+import {
+  ArrowDown,
+  ArrowUpRight,
+  Terminal,
+  Code2,
+  BriefcaseBusiness,
+} from "lucide-react";
 
 const Hero = () => {
   return (
@@ -14,7 +20,7 @@ const Hero = () => {
         <div>
           <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-violet-500/30 bg-violet-500/10 px-4 py-2 text-sm text-violet-300">
             <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" />
-            Developer • Builder • Problem Solver
+            Software Developer • Full-Stack Builder
           </div>
 
           <p className="mb-4 text-lg font-medium tracking-wide text-gray-400">
@@ -30,13 +36,15 @@ const Hero = () => {
           </h1>
 
           <h2 className="mt-6 text-xl font-semibold text-gray-300 sm:text-2xl">
-            Building Digital Experiences
+            Full-Stack Development & Enterprise Technology
           </h2>
 
           <p className="mt-6 max-w-xl text-base leading-8 text-gray-400">
-            Welcome to my development hub. Explore my software projects,
-            experiments, and applications as I build, learn, and create
-            solutions through code.
+            I'm a software developer with full-stack web and mobile
+            development training and professional experience supporting
+            Oracle Fusion Cloud ERP. I enjoy building practical applications,
+            exploring new technologies, and creating software that solves
+            real-world problems.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-4">
@@ -49,15 +57,24 @@ const Hero = () => {
             </a>
 
             <a
+              href="https://foxsboi37.github.io/james-houston-portfolio/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-xl border border-cyan-500/30 bg-cyan-500/5 px-7 py-4 font-semibold text-cyan-300 transition hover:-translate-y-1 hover:border-cyan-400 hover:bg-cyan-500/10"
+            >
+              <Code2 size={19} />
+              My Portfolio
+              <ArrowUpRight size={17} />
+            </a>
+
+            <a
               href="https://github.com/foxsboi37"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-7 py-4 font-semibold text-gray-200 transition hover:border-violet-500/50 hover:bg-white/10"
             >
-              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.06 1.15a10.63 10.63 0 0 1 5.57 0c2.12-1.45 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.3-2.61 5.24-5.1 5.52.4.35.76 1.02.76 2.06v3.05c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z" />
-              </svg>
               GitHub
+              <ArrowUpRight size={17} />
             </a>
           </div>
 
@@ -86,7 +103,7 @@ const Hero = () => {
 
             <div className="space-y-5 p-7 font-mono text-sm sm:p-9">
               <p className="text-gray-500">
-                // Welcome to my workspace
+                // Welcome to my development workspace
               </p>
 
               <p>
@@ -102,13 +119,13 @@ const Hero = () => {
                 </p>
 
                 <p>
-                  <span className="text-gray-400">role:</span>{" "}
-                  <span className="text-green-300">"Software Developer"</span>,
+                  <span className="text-gray-400">background:</span>{" "}
+                  <span className="text-green-300">"Oracle ERP"</span>,
                 </p>
 
                 <p>
-                  <span className="text-gray-400">focus:</span>{" "}
-                  <span className="text-green-300">"Full Stack Development"</span>,
+                  <span className="text-gray-400">development:</span>{" "}
+                  <span className="text-green-300">"Full Stack"</span>,
                 </p>
 
                 <p>
@@ -119,15 +136,16 @@ const Hero = () => {
                   <p>"React",</p>
                   <p>"TypeScript",</p>
                   <p>"JavaScript",</p>
-                  <p>"APIs",</p>
-                  <p>"SQL"</p>
+                  <p>"MongoDB",</p>
+                  <p>"SQL",</p>
+                  <p>"Oracle Fusion Cloud"</p>
                 </div>
 
                 <p><span className="text-white">],</span></p>
 
                 <p>
                   <span className="text-gray-400">mindset:</span>{" "}
-                  <span className="text-green-300">"Always Learning"</span>
+                  <span className="text-green-300">"Build. Learn. Improve."</span>
                 </p>
               </div>
 
