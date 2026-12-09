@@ -6,7 +6,12 @@ export interface Project {
   technologies: string[];
   githubUrl: string;
   liveUrl?: string;
-  category: "Web App" | "Portfolio" | "Tool" | "Other";
+  category:
+    | "Web App"
+    | "Portfolio"
+    | "Tool"
+    | "Other"
+    | "Full-Stack SaaS";
   featured: boolean;
   status: "Live" | "In Development" | "Completed";
 }

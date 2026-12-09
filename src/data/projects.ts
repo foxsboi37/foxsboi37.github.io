@@ -96,8 +96,7 @@ export const projects: Project[] = [
     ],
     githubUrl:
       "https://github.com/foxsboi37/FOXDEV-Project-Flow",
-    category: "Web App",
-    featured: true,
+    category: "Full-Stack SaaS",    featured: true,
     status: "In Development",
   },
 ];
