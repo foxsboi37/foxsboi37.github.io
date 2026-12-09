@@ -1,6 +1,8 @@
 import {
-  ArrowRight,
-  Github,
+  ArrowUpRight,
+  Code2,
+  ArrowDown,
+  Terminal,
 } from "lucide-react";
 
 const Hero = () => {
